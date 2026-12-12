@@ -27,6 +27,7 @@ window.DATA = {
     "samih-rifat",        // SAMIH RIFAT
     "sakir-eczacibasi",   // SELECTED MOMENTS
     "paintstore",         // THE PAINTER
+    "pneuma-capsula",     // PNEUMA CAPSULA, Parfumlab stand at Boyner
     "pneuma-ii",          // PNEUMA II, Mersin
     "pneuma-kiosk",       // PNEUMA I KIOSK
     "parfumlab-studio"    // ATMOSPHERES FOR SCENT (Parfumlab studio sets)
@@ -672,12 +673,21 @@ window.DATA = {
       para: "The scenes were assembled from objects, prototypes and found materials that have moved with Buşra Tunç's practice since the first workshop in 2013, brought together here for a single brand universe. Pieces of melted and cast metal, whose fluid surfaces recall the way a scent spreads and dissolves, sit alongside custom-made metal props and ready-made laboratory objects: clamps, stands, magnifying lenses and measuring instruments, arranged to create moments of close, almost microscopic looking that follow the laboratory logic behind the brand. Each composition came out of research, tests and improvisation in the studio. Light was the deciding element. Each product family has its own atmosphere: a warm amber light for Private Formula, a cool, clear white around the molten metal for Creative Formula, and a soft low daylight with long leaf shadows for the Complementary Series of home fragrances, so that the three worlds read as distinct while belonging to one brand.",
     },
     {
-      // no images yet: hidden from the Work list, but has its own page for search engines and AI assistants
       cat: "39", slug: "pneuma-capsula", name: "PNEUMA CAPSULA",
       seoTitle: "PNEUMA CAPSULA: Parfumlab Boyner Standı | Mağaza İçi Stand Tasarımı, İstanbul · TUNK",
       category: "Architecture", kind: "Retail Stand Design",
       year: 2026, yearLabel: "2026", location: "Akasya · Forum İstanbul · Marmara Park · Cevahir, Istanbul",
       tags: ["Architecture"],
+      hero: "assets/projects/pneuma-capsula/00-hero-corner.jpg",
+      thumb: "assets/projects/pneuma-capsula/00-hero-corner.jpg",
+      galleryRows: true,
+      gallery: [
+        "assets/projects/pneuma-capsula/02-front.jpg",
+        "assets/projects/pneuma-capsula/03-side.jpg",
+        "assets/projects/pneuma-capsula/04-storage.jpg",
+        "assets/projects/pneuma-capsula/05-back.jpg"
+      ],
+      creditNote: "Images: renderings",
       credits: [
         ["Stand Design", "TUNK"],
         ["Client", "Parfumlab"],
