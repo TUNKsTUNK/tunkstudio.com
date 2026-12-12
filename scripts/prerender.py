@@ -143,7 +143,8 @@ def render_llms(data, seo, projects):
             '', '## Projects', '']
     for p in projects:
         facts = ', '.join(x for x in [p.get('kind'), p.get('location'), p.get('yearLabel'), p.get('award')] if x)
-        out.append(f"- [{p['name']}]({SITE}/work/{p['slug']}): {clean(p.get('summary'))} ({facts})")
+        out.append(f"- [{p['name']}]({SITE}/work/{p['slug']}): {clean(p.get('summary'))} ({facts})"
+                   + (f" {clean(p['paraTr'])}" if p.get('paraTr') else ''))
     out += ['', '## Clients and collaborators', '', ', '.join(about.get('clients', [])),
             '', '## Selected press', '']
     out += [f"- [{clean(i.get('name'))}]({i.get('url')}): {i.get('pub')}, {i.get('year')}" for i in press.get('items', [])]
@@ -208,6 +209,7 @@ def main():
                                                                 ('Photography', p.get('photographer'))]
         dl = '<dl>' + ''.join(f'<dt>{k}</dt><dd>{esc(v)}</dd>' for k, v in facts if v) + '</dl>'
         note = f'<p>{esc(p["creditNote"])}</p>' if p.get('creditNote') else ''
+        tr = f'<p lang="tr">{esc(p["paraTr"])}</p>' if p.get('paraTr') else ''
         # <noscript>: browsers running the app never fetch these twice
         imgs = '<noscript>' + ''.join(
             f'<img src="/{esc(g.lstrip("./"))}" alt="{esc(p["name"])}, {esc(p.get("kind"))}, {esc(loc)}: TUNK" />'
@@ -215,7 +217,7 @@ def main():
                                         for x in p.get('gallery') or []] if g) + '</noscript>'
         nxt = projects[(i + 1) % len(projects)]
         body = (f'{nav}<article><h1>{esc(p["name"])}</h1><p>{esc(s["desc"])}</p>'
-                f'{paragraphs(p.get("para"))}{read_more(p)}{dl}{note}{imgs}</article>'
+                f'{paragraphs(p.get("para"))}{tr}{read_more(p)}{dl}{note}{imgs}</article>'
                 f'<p><a href="/work">All projects</a> · Next: <a href="/work/{esc(nxt["slug"])}">{esc(nxt["name"])}</a></p>')
         hero = p.get('hero') if not (p.get('heroVideo') or p.get('heroVideoLocal')) else None
         write(f'work/{p["slug"]}.html',

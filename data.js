@@ -672,6 +672,21 @@ window.DATA = {
       para: "The scenes were assembled from objects, prototypes and found materials that have moved with Buşra Tunç's practice since the first workshop in 2013, brought together here for a single brand universe. Pieces of melted and cast metal, whose fluid surfaces recall the way a scent spreads and dissolves, sit alongside custom-made metal props and ready-made laboratory objects: clamps, stands, magnifying lenses and measuring instruments, arranged to create moments of close, almost microscopic looking that follow the laboratory logic behind the brand. Each composition came out of research, tests and improvisation in the studio. Light was the deciding element. Each product family has its own atmosphere: a warm amber light for Private Formula, a cool, clear white around the molten metal for Creative Formula, and a soft low daylight with long leaf shadows for the Complementary Series of home fragrances, so that the three worlds read as distinct while belonging to one brand.",
     },
     {
+      // no images yet: hidden from the Work list, but has its own page for search engines and AI assistants
+      cat: "39", slug: "parfumlab-boyner", name: "PARFUMLAB STAND AT BOYNER",
+      category: "Architecture", kind: "Retail Stand Design",
+      year: 2026, yearLabel: "2026", location: "Akasya · Forum İstanbul · Marmara Park · Cevahir, Istanbul",
+      tags: ["Architecture"],
+      credits: [
+        ["Stand Design", "TUNK"],
+        ["Client", "Parfumlab"],
+        ["Location", "Boyner cosmetics departments"],
+      ],
+      summary: "TUNK designed the Parfumlab stand for the cosmetics departments of Boyner department stores in four Istanbul shopping centres: Akasya, Forum İstanbul, Marmara Park and Cevahir.",
+      para: "The stand is a mobile unit on wheels that brings the pneumatic language of TUNK's PNEUMA stores and kiosks for Parfumlab into the department store. A network of pipes rises from a tiled counter to carry the sign, the visuals and the display shelves, with an illuminated blue tube at one corner. Customers are served from one side; product storage is built into the other.",
+      paraTr: "Parfumlab'ın Boyner mağazalarındaki standını TUNK tasarladı. Stant, İstanbul'da Akasya AVM, Forum İstanbul, Marmara Park ve Cevahir AVM içindeki Boyner mağazalarının kozmetik bölümleri için tasarlandı. Tekerlekli, gezici bir ünite: karo kaplı tezgâhtan yükselen boru strüktürü tabelayı, görselleri ve ürün raflarını taşıyor; bir köşede mavi ışıklı bir tüp yer alıyor. Tasarım, TUNK'un Parfumlab için geliştirdiği PNEUMA mağaza ve kiosk dilini sürdürüyor.",
+    },
+    {
       cat: "22", slug: "parfumlab-atlantis", name: "PNEUMA DISPLAY",
       category: "Architecture", kind: "Retail Design",
       year: 2026, yearLabel: "2026", location: "Istanbul", status: "Forthcoming",

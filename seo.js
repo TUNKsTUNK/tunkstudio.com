@@ -43,6 +43,7 @@ const KIND_TR = {
   'Education Interior': 'Atölye ve Eğitim Mekanı Tasarımı',
   'Residential': 'Konut Mimarisi',
   'Retail Design': 'Mağaza Tasarımı',
+  'Retail Stand Design': 'Mağaza İçi Stand Tasarımı',
   'Lighting Design': 'Aydınlatma Tasarımı',
   'Installation': 'Enstalasyon Tasarımı',
   'Installation Design': 'Enstalasyon Tasarımı',
