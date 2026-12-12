@@ -673,7 +673,8 @@ window.DATA = {
     },
     {
       // no images yet: hidden from the Work list, but has its own page for search engines and AI assistants
-      cat: "39", slug: "parfumlab-boyner", name: "PARFUMLAB STAND AT BOYNER",
+      cat: "39", slug: "pneuma-capsula", name: "PNEUMA CAPSULA",
+      seoTitle: "PNEUMA CAPSULA: Parfumlab Boyner Standı | Mağaza İçi Stand Tasarımı, İstanbul · TUNK",
       category: "Architecture", kind: "Retail Stand Design",
       year: 2026, yearLabel: "2026", location: "Akasya · Forum İstanbul · Marmara Park · Cevahir, Istanbul",
       tags: ["Architecture"],
@@ -682,9 +683,9 @@ window.DATA = {
         ["Client", "Parfumlab"],
         ["Location", "Boyner cosmetics departments"],
       ],
-      summary: "TUNK designed the Parfumlab stand for the cosmetics departments of Boyner department stores in four Istanbul shopping centres: Akasya, Forum İstanbul, Marmara Park and Cevahir.",
-      para: "The stand is a mobile unit on wheels that brings the pneumatic language of TUNK's PNEUMA stores and kiosks for Parfumlab into the department store. A network of pipes rises from a tiled counter to carry the sign, the visuals and the display shelves, with an illuminated blue tube at one corner. Customers are served from one side; product storage is built into the other.",
-      paraTr: "Parfumlab'ın Boyner mağazalarındaki standını TUNK tasarladı. Stant, İstanbul'da Akasya AVM, Forum İstanbul, Marmara Park ve Cevahir AVM içindeki Boyner mağazalarının kozmetik bölümleri için tasarlandı. Tekerlekli, gezici bir ünite: karo kaplı tezgâhtan yükselen boru strüktürü tabelayı, görselleri ve ürün raflarını taşıyor; bir köşede mavi ışıklı bir tüp yer alıyor. Tasarım, TUNK'un Parfumlab için geliştirdiği PNEUMA mağaza ve kiosk dilini sürdürüyor.",
+      summary: "PNEUMA CAPSULA is the Parfumlab stand designed by TUNK for the cosmetics departments of Boyner department stores in four Istanbul shopping centres: Akasya, Forum İstanbul, Marmara Park and Cevahir.",
+      para: "Capsula is Latin for a small case, the root of the word capsule, and the name of what travels through a pneumatic tube. The stand is that capsule: a mobile unit on wheels that brings the pneumatic language of TUNK's PNEUMA stores and kiosks for Parfumlab into the department store. A network of pipes rises from a tiled counter to carry the sign, the visuals and the display shelves, with an illuminated blue tube at one corner. Customers are served from one side; product storage is built into the other.",
+      paraTr: "Parfumlab'ın Boyner mağazalarındaki standı PNEUMA CAPSULA'yı TUNK tasarladı. Stant, İstanbul'da Akasya AVM, Forum İstanbul, Marmara Park ve Cevahir AVM içindeki Boyner mağazalarının kozmetik bölümleri için tasarlandı. Adını Latincede küçük kutu anlamına gelen ve kapsül sözcüğünün kökeni olan capsula'dan alıyor. Tekerlekli, gezici bir ünite: karo kaplı tezgâhtan yükselen boru strüktürü tabelayı, görselleri ve ürün raflarını taşıyor; bir köşede mavi ışıklı bir tüp yer alıyor. Tasarım, TUNK'un Parfumlab için geliştirdiği PNEUMA mağaza ve kiosk dilini sürdürüyor.",
     },
     {
       cat: "22", slug: "parfumlab-atlantis", name: "PNEUMA DISPLAY",

@@ -69,7 +69,7 @@ function pageSEO(page) {
     // this kind of work are in Turkish ("sergi tasarımı", "konut iç mimarisi").
     const kindTR = KIND_TR[p.kind] || KIND_TR[p.category] || '';
     const locTR = trPlace(loc);
-    const title = `${p.name} | ${kindTR ? kindTR + ', ' : ''}${locTR} · TUNK`;
+    const title = p.seoTitle || `${p.name} | ${kindTR ? kindTR + ', ' : ''}${locTR} · TUNK`;
     const desc = [kindTR, locTR, p.yearLabel].filter(Boolean).join(' · ') + '. '
       + (p.summary || '') + ` ${p.kind || p.category || ''}, ${loc}. `
       + 'TUNK: İstanbul mimarlık, sergi tasarımı ve mekânsal enstalasyon stüdyosu.';
