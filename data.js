@@ -676,17 +676,14 @@ window.DATA = {
       cat: "39", slug: "pneuma-capsula", name: "PNEUMA CAPSULA",
       seoTitle: "Boyner Parfumlab Parfüm Standı Tasarımı: TUNK | PNEUMA CAPSULA, İstanbul",
       // search description, picture captions and other names people look the stand up by
-      seoDesc: "Boyner mağazalarındaki Parfumlab parfüm standını TUNK tasarladı: Akasya, Forum İstanbul, Marmara Park ve Cevahir, kozmetik bölümleri. Parfumlab perfume stand at Boyner, Istanbul, designed by TUNK.",
+      seoDesc: "Boyner mağazalarındaki Parfumlab parfüm standını TUNK tasarladı: İstanbul'da dört farklı noktada, kozmetik bölümlerinde. Parfumlab perfume stand at Boyner, Istanbul, designed by TUNK.",
       altName: "PNEUMA CAPSULA, Parfumlab perfume stand at Boyner (Boyner Parfumlab parfüm standı)",
       aka: ["Parfumlab Boyner Standı", "Boyner Parfumlab Parfüm Standı", "Boyner Parfüm Ünitesi", "Parfumlab Stand at Boyner"],
-      places: ["Boyner, Akasya AVM, İstanbul", "Boyner, Forum İstanbul AVM, İstanbul", "Boyner, Marmara Park AVM, İstanbul", "Boyner, Cevahir AVM, İstanbul"],
       category: "Architecture", kind: "Retail Stand Design",
-      year: 2026, yearLabel: "2026", location: "Akasya · Forum İstanbul · Marmara Park · Cevahir, Istanbul",
+      year: 2026, yearLabel: "2026", location: "Four locations, Istanbul",
       tags: ["Architecture"],
       hero: "assets/projects/pneuma-capsula/parfumlab-boyner-stand-hero.jpg",
-      heroPos: "center 7%",
-      thumb: "assets/projects/pneuma-capsula/parfumlab-boyner-stand-01-front.jpg",
-      thumbPos: "center 7%",
+      thumb: "assets/projects/pneuma-capsula/parfumlab-boyner-stand-hero.jpg",
       galleryRows: true,
       gallery: [
         // the built stand first, then the design renderings
@@ -698,15 +695,12 @@ window.DATA = {
         "assets/projects/pneuma-capsula/parfumlab-boyner-stand-render-front.jpg",
         "assets/projects/pneuma-capsula/parfumlab-boyner-stand-render-storage.jpg"
       ],
-      creditNote: "Images: photographs with retouched backgrounds, followed by design renderings",
       credits: [
         ["Stand Design", "TUNK"],
         ["Client", "Parfumlab"],
         ["Location", "Boyner cosmetics departments"],
       ],
-      summary: "PNEUMA CAPSULA is the Parfumlab perfume stand designed by TUNK for the cosmetics departments of Boyner department stores in four Istanbul shopping centres: Akasya, Forum İstanbul, Marmara Park and Cevahir.",
-      para: "Capsula is Latin for a small case, the root of the word capsule, and the name of what travels through a pneumatic tube. The stand is that capsule: a single compact unit that brings the pneumatic language of TUNK's PNEUMA stores and kiosks for Parfumlab into the department store. A network of white pipes rises from a counter clad in grey tiles and carries the sign, the screens, the spotlights and the display shelves. At one corner an illuminated tube runs the height of the stand and continues into the counter as a clear cylinder holding the perfume bottles. Customers are served from the front; drawers and product storage are built into the back. The renderings show the design in its earlier blue version.",
-      paraTr: "Boyner mağazalarındaki Parfumlab parfüm standını mimarlık ve tasarım stüdyosu TUNK tasarladı. PNEUMA CAPSULA adlı stant, İstanbul'da Akasya AVM, Forum İstanbul, Marmara Park ve Cevahir AVM içindeki Boyner mağazalarının kozmetik bölümleri için geliştirildi. Adını Latincede küçük kutu anlamına gelen ve kapsül sözcüğünün kökeni olan capsula'dan alıyor. Gri karo kaplı tezgâhtan yükselen beyaz boru strüktürü tabelayı, ekranları, aydınlatmayı ve ürün raflarını taşıyor. Bir köşedeki ışıklı tüp, tezgâhın içinde parfüm şişelerinin sergilendiği şeffaf bir silindire dönüşüyor. Arka yüzde çekmeceler ve ürün deposu bulunuyor. Parfüm ünitesi, TUNK'un Parfumlab için tasarladığı PNEUMA mağaza ve kiosklarının dilini sürdürüyor.",
+      summary: "PNEUMA CAPSULA is the Parfumlab perfume stand designed by TUNK for the cosmetics departments of Boyner department stores in four different locations in Istanbul.",
     },
     {
       cat: "22", slug: "parfumlab-atlantis", name: "PNEUMA DISPLAY",

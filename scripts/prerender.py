@@ -144,7 +144,7 @@ def render_llms(data, seo, projects):
     for p in projects:
         facts = ', '.join(x for x in [p.get('kind'), p.get('location'), p.get('yearLabel'), p.get('award')] if x)
         out.append(f"- [{p['name']}]({SITE}/work/{p['slug']}): {clean(p.get('summary'))} ({facts})"
-                   + (f" {clean(p['paraTr'])}" if p.get('paraTr') else ''))
+                   + (f" {clean(p.get('paraTr') or p.get('seoDesc'))}" if p.get('paraTr') or p.get('seoDesc') else ''))
     out += ['', '## Clients and collaborators', '', ', '.join(about.get('clients', [])),
             '', '## Selected press', '']
     out += [f"- [{clean(i.get('name'))}]({i.get('url')}): {i.get('pub')}, {i.get('year')}" for i in press.get('items', [])]
