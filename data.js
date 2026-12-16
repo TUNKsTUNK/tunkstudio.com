@@ -682,15 +682,15 @@ window.DATA = {
       category: "Architecture", kind: "Retail Stand Design",
       year: 2026, yearLabel: "2026", location: "Four locations, Istanbul",
       tags: ["Architecture"],
-      hero: "assets/projects/pneuma-capsula/parfumlab-boyner-stand-hero.jpg",
-      thumb: "assets/projects/pneuma-capsula/parfumlab-boyner-stand-hero.jpg",
+      hero: "assets/projects/pneuma-capsula/parfumlab-boyner-istanbul-hero.jpg",
+      thumb: "assets/projects/pneuma-capsula/parfumlab-boyner-istanbul-hero.jpg",
       galleryRows: true,
       gallery: [
         // the built stand first, then the design renderings
-        "assets/projects/pneuma-capsula/parfumlab-boyner-stand-01-front.jpg",
-        "assets/projects/pneuma-capsula/parfumlab-boyner-stand-02-corner.jpg",
-        "assets/projects/pneuma-capsula/parfumlab-boyner-stand-03-back.jpg",
-        "assets/projects/pneuma-capsula/parfumlab-boyner-stand-04-tube.jpg",
+        "assets/projects/pneuma-capsula/parfumlab-boyner-istanbul-01-front.jpg",
+        "assets/projects/pneuma-capsula/parfumlab-boyner-istanbul-02-corner.jpg",
+        "assets/projects/pneuma-capsula/parfumlab-boyner-istanbul-03-back.jpg",
+        "assets/projects/pneuma-capsula/parfumlab-boyner-istanbul-04-tube.jpg",
         { src: "assets/projects/pneuma-capsula/parfumlab-boyner-stand-render-corner.jpg", wide: true },
         "assets/projects/pneuma-capsula/parfumlab-boyner-stand-render-front.jpg",
         "assets/projects/pneuma-capsula/parfumlab-boyner-stand-render-storage.jpg"
