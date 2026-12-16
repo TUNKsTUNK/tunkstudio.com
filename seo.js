@@ -70,7 +70,7 @@ function pageSEO(page) {
     const kindTR = KIND_TR[p.kind] || KIND_TR[p.category] || '';
     const locTR = trPlace(loc);
     const title = p.seoTitle || `${p.name} | ${kindTR ? kindTR + ', ' : ''}${locTR} · TUNK`;
-    const desc = [kindTR, locTR, p.yearLabel].filter(Boolean).join(' · ') + '. '
+    const desc = p.seoDesc || [kindTR, locTR, p.yearLabel].filter(Boolean).join(' · ') + '. '
       + (p.summary || '') + ` ${p.kind || p.category || ''}, ${loc}. `
       + 'TUNK: İstanbul mimarlık, sergi tasarımı ve mekânsal enstalasyon stüdyosu.';
     return {
@@ -81,6 +81,7 @@ function pageSEO(page) {
         '@context': 'https://schema.org',
         '@type': 'CreativeWork',
         name: p.name,
+        alternateName: p.aka || undefined,
         description: p.summary || desc,
         url: base + '/work/' + p.slug,
         // every project photo, captioned with the studio name so image search ties the work to TUNK
@@ -90,14 +91,14 @@ function pageSEO(page) {
           return srcs.length ? srcs.map((g) => ({
             '@type': 'ImageObject',
             contentUrl: base + '/' + g.replace(/^\.?\//, ''),
-            caption: `${p.name} by TUNK, ${p.kind || p.category || ''}, ${loc}`,
+            caption: `${p.altName || p.name} by TUNK, ${p.kind || p.category || ''}, ${loc}`,
             creditText: p.photographer || undefined,
             creator: { '@type': 'Organization', '@id': base + '/#studio', name: SITE_NAME },
           })) : undefined;
         })(),
         dateCreated: p.yearLabel || String(p.year || ''),
-        locationCreated: { '@type': 'Place', name: loc },
-        keywords: [p.category, p.kind, ...(p.tags || [])].filter(Boolean).join(', '),
+        locationCreated: p.places ? p.places.map((n) => ({ '@type': 'Place', name: n })) : { '@type': 'Place', name: loc },
+        keywords: [p.category, p.kind, ...(p.tags || []), ...(p.aka || [])].filter(Boolean).join(', '),
         award: p.award || undefined,
         creator: { '@type': 'Organization', '@id': base + '/#studio', name: SITE_NAME, url: base },
       },

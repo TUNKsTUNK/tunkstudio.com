@@ -171,10 +171,10 @@
 <body>
   <div id="root"><div class="prerender" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"><nav><a href="/">Studio</a> · <a href="/work">Work</a> · <a href="/about">About</a> · <a href="/press">Press</a> · <a href="/contact">Contact</a></nav><p>Selected work by TUNK: sergi tasarımı, mekânsal enstalasyon, perakende mağaza tasarımı, aydınlatma tasarımı ve konut mimarisi. Exhibition architecture, retail interiors, installation art, lighting design and residential architecture in Istanbul.</p><h1>Work</h1><ul><li><a href="/work/postane">POSTANE</a>, Interior &amp; Lighting, Galata, Istanbul, 2021</li><li><a href="/work/40-kapili-oda">THE ROOM WITH FORTY DOORS</a>, Immersive Exhibition, Istanbul, 2022</li><li><a href="/work/louis-kahn">RE/FRAMING LOUIS KAHN</a>, Spatial Video Installation, Pera Museum, Istanbul, 2017</li><li><a href="/work/parajanov">PARAJANOV WITH SARKIS</a>, Exhibition Architecture, Pera Museum, Istanbul, 2018</li><li><a href="/work/mitto">Mitto</a>, Commercial Interior, Istanbul, 2022</li><li><a href="/work/remix">Remix</a>, Exhibition, Istanbul, 2019</li><li><a href="/work/moda">Moda</a>, Residential Interior, Moda, Istanbul, 2017</li><li><a href="/work/cagan">CAGAN</a>, Office Interior, Istanbul, 2020</li><li><a href="/work/oculus">Oculus</a>, Installation · Performance, Tophane-i Amire, Istanbul, 2016</li><li><a href="/work/galata-ormanci">Galata Apt</a>, Residential Interior, Galata, Istanbul, 2025</li><li><a href="/work/submarine">SUBMARINE</a>, Residential, Göcek, Muğla, 2020</li><li><a href="/work/gaziantep">KARAPINAR HOUSE</a>, Residential, Karapınar, Gaziantep, 2022</li><li><a href="/work/sazli">Sazlı House</a>, Residential, Sazlı, Çanakkale, 2023</li><li><a href="/work/oregon">Oregon</a>, Office Interior, Istanbul, 2021</li><li><a href="/work/cemiyet">Cemiyet</a>, Commercial Interior, Istanbul, 2018</li><li><a href="/work/hali-atolyesi">WEAVING THE STRUCTURE</a>, Education Interior, Mimar Sinan Fine Arts University, Istanbul, 2022</li><li><a href="/work/parfumlab-pneuma">PNEUMA FLAGSHIP STORE</a>, Retail Design, Istanbul, 2026</li><li><a href="/work/pneuma-ii">PNEUMA II</a>, Retail Design, Mersin, 2025</li><li><a href="/work/pneuma-kiosk">PNEUMA I KIOSK</a>, Retail Design, Ankara, Istanbul, 2025–2026</li><li><a href="/work/parfumlab-studio">ATMOSPHERES FOR SCENT</a>, Spatial Set Design, Istanbul, 2025</li><li><a href="/work/pneuma-capsula">PNEUMA CAPSULA</a>, Retail Stand Design, Akasya · Forum İstanbul · Marmara Park · Cevahir, Istanbul, 2026</li><li><a href="/work/parfumlab-atlantis">PNEUMA DISPLAY</a>, Retail Design, Istanbul, 2026</li><li><a href="/work/akbank-30">A SPACE OF INSIGHT</a>, Exhibition Architecture, Akbank Sanat, Istanbul, 2023</li><li><a href="/work/sakir-eczacibasi">SELECTED MOMENTS</a>, Exhibition Architecture · Video Installation, Istanbul Modern, Istanbul, 2020</li><li><a href="/work/samih-rifat">Samih Rıfat “Much Is to Be Done”</a>, Exhibition Architecture, Pera Museum, Istanbul, 2025</li><li><a href="/work/gorunmeyen-anitlar">INVISIBLE MONUMENTS</a>, Exhibition Architecture, FMV Galeri Işık, Nişantaşı, Istanbul, 2025</li><li><a href="/work/liminal">LIMINAL</a>, Lighting Design, Istanbul, 2016</li><li><a href="/work/ather">ÄTHER</a>, Site-Specific Light Installation, Goethe-Institut, Galatasaray, Istanbul, 2020</li><li><a href="/work/skins">SKINS</a>, Installation Design, Sanatorium · Istanbul Modern, Istanbul, 2019</li><li><a href="/work/yonergeler">INSTRUCTIONS</a>, Installation, Istanbul, 2019</li><li><a href="/work/paintstore">The Painter</a>, Installation, Sanatorium, Istanbul, 2023</li><li><a href="/work/maslak-venue">Maslak Venue</a>, Permanent Installation, Maslak, Istanbul, N/A</li><li><a href="/work/pana-helical">HELICAL</a>, Permanent Installation, Istanbul, N/A</li><li><a href="/work/kohenler-oid">OID</a>, Permanent Installation, Istanbul, N/A</li><li><a href="/work/kongre-merkezi">Kongre Merkezi</a>, Temporary Installation, Istanbul, N/A</li><li><a href="/work/tersane-duvar">TERSANE</a>, Proposal · Unrealised, Istanbul, N/A</li><li><a href="/work/ozdilek">OZDILEK</a>, Proposal · Unrealised, , N/A</li></ul></div></div>
   <!-- Bump ?v= (any changed value) whenever data.js changes -- data.js is served with a 4h browser cache-control header, so without a version bust, edits can appear "not deployed" in a visitor's browser for hours even after a correct push and a Cloudflare purge. -->
-  <script src="data.js?v=35a787a306"></script>
-  <script src="seo.js?v=1a81fa86c9"></script>
+  <script src="data.js?v=b67a43a66d"></script>
+  <script src="seo.js?v=b5c7683ee4"></script>
   <!-- phone-size copies of project photos (scripts/make_variants.sh) -->
-  <script src="assets/img-variants.js?v=e46b8dbe15"></script>
+  <script src="assets/img-variants.js?v=9ca7ee9caf"></script>
   <script type="text/babel" data-presets="react">
 // @ds-adherence-ignore -- omelette starter scaffold (raw elements/hex/px by design)
 
@@ -813,7 +813,7 @@ function LazyImg({ src, srcSet, sizes, alt, ...rest }) {
     : <img ref={ref} {...rest} alt="" style={{ ...(rest.style || {}), ...(rest.width && rest.height ? { aspectRatio: `${rest.width} / ${rest.height}` } : {}) }} />;
 }
 
-function Frame({ ratio = '4/3', num = '№ 00', meta = '', dim = '', accent = null, wm = null, img = null, alt = '', bare = false, style = {}, fit = 'cover', eager = false, sizes = HALF_SIZES }) {
+function Frame({ ratio = '4/3', num = '№ 00', meta = '', dim = '', accent = null, wm = null, img = null, alt = '', bare = false, style = {}, fit = 'cover', eager = false, sizes = HALF_SIZES, pos }) {
   // eager = above the fold (project hero): load first, no srcset (cover-cropped full screen needs the full file)
   const imgProps = eager
     ? { loading: 'eager', fetchpriority: 'high', decoding: 'async' }
@@ -824,14 +824,14 @@ function Frame({ ratio = '4/3', num = '№ 00', meta = '', dim = '', accent = nu
     return (
       <div className={`frame bare ${img ? 'has-img' : ''}`} style={{ aspectRatio: ratio, ...style }}>
         {img ?
-        <Img className="frame-img" src={img} alt={alt} {...imgProps} style={{ objectFit: fit }} /> :
+        <Img className="frame-img" src={img} alt={alt} {...imgProps} style={{ objectFit: fit, objectPosition: pos }} /> :
         <React.Fragment><div className="grain" /><div className="inset" /></React.Fragment>}
       </div>);
   }
   return (
     <div className={`frame ${img ? 'has-img' : ''}`} style={{ aspectRatio: ratio, ...style }}>
       {img ?
-      <Img className="frame-img" src={img} alt={alt} {...imgProps} style={{ objectFit: fit }} /> :
+      <Img className="frame-img" src={img} alt={alt} {...imgProps} style={{ objectFit: fit, objectPosition: pos }} /> :
 
       <React.Fragment>
           <div className="grain" />
@@ -990,7 +990,7 @@ function Tile({ p, go }) {
   return (
     <div className="tile2" onClick={() => go({ id: 'project', project: p })}>
       <Frame ratio="4/3" num={`№ ${p.cat}`} meta={`${loc} · ${p.kind.toUpperCase()}`}
-      img={p.thumb || p.hero} alt={`${p.name}: ${p.kind}, ${p.location || 'Istanbul'}`} accent={p.accent} wm={p.cat} />
+      img={p.thumb || p.hero} pos={p.slug === 'pneuma-capsula' ? p.thumbPos : undefined} alt={`${p.altName || p.name}: ${p.kind}, ${p.location || 'Istanbul'}`} accent={p.accent} wm={p.cat} />
       <div className="meta">
         <div className="nm">{p.name}</div>
         <div className="yr">{p.yearLabel}</div>
@@ -1214,7 +1214,7 @@ function SelectedWork({ go }) {
                 </div>
                 <div className={`media ${p.slug === 'submarine' ? 'media-natural' : ''}`} onClick={() => go({ id: 'project', project: p })}>
                   <Frame ratio={big ? '21/9' : '16/9'} num={`№ ${p.cat}`}
-                  meta={`${loc} · ${p.kind.toUpperCase()}`} img={p.thumb || p.hero} alt={`${p.name}: ${p.kind}, ${p.location || 'Istanbul'}`}
+                  meta={`${loc} · ${p.kind.toUpperCase()}`} img={p.thumb || p.hero} pos={p.slug === 'pneuma-capsula' ? p.thumbPos : undefined} alt={`${p.altName || p.name}: ${p.kind}, ${p.location || 'Istanbul'}`}
                   accent={p.accent} wm={p.cat} fit="cover" />
                 </div>
                 <div className="title-line" onClick={() => go({ id: 'project', project: p })} style={{ cursor: 'pointer' }}>
@@ -1410,7 +1410,7 @@ function ProjectPage({ project, go }) {
               />
             </div>
           ) : (
-            <Frame ratio="auto" num={`№ ${p.cat}`} meta="" img={p.hero} alt={`${p.name}: ${p.kind}, ${p.location || 'Istanbul'}`} accent={p.accent}
+            <Frame ratio="auto" num={`№ ${p.cat}`} meta="" img={p.hero} pos={p.heroPos} alt={`${p.altName || p.name}: ${p.kind}, ${p.location || 'Istanbul'}`} accent={p.accent}
                    bare eager wm={p.cat} style={{ position: 'absolute', inset: 0, aspectRatio: 'auto' }}
                    fit={(p.slug === 'submarine' || p.slug === 'pneuma-ii') ? 'contain' : 'cover'} />
           )}
@@ -1483,7 +1483,7 @@ function ProjectPage({ project, go }) {
                       <figcaption className="pl-cap">{String(k + 1).padStart(2, '0')} · FILM</figcaption>
                     </figure>
                     <figure className="g-cell g-pair-img" onClick={() => openLb(next)}>
-                      <LazyImg src={next} alt={`${p.name}, ${p.kind}, ${p.location || 'Istanbul'}: TUNK ${String(k + 2).padStart(2, '0')}`} decoding="async" {...imgAttrs(next)} sizes={HALF_SIZES} />
+                      <LazyImg src={next} alt={`${p.altName || p.name}, ${p.kind}, ${p.location || 'Istanbul'}: TUNK ${String(k + 2).padStart(2, '0')}`} decoding="async" {...imgAttrs(next)} sizes={HALF_SIZES} />
                       <figcaption className="pl-cap">{String(k + 2).padStart(2, '0')}</figcaption>
                     </figure>
                   </Reveal>
@@ -1498,7 +1498,7 @@ function ProjectPage({ project, go }) {
                       <figcaption className="pl-cap">{String(k + 1).padStart(2, '0')} · FILM</figcaption>
                     </Reveal>
                   : <Reveal as="figure" className={`g-cell${featureSrcs.has(g) ? ' g-feature' : wideSrcs.has(g) ? ' g-wide' : ''}`} key={k} delay={(k % 3) * 60} onClick={() => openLb(g)}>
-                      <LazyImg src={g} alt={`${p.name}, ${p.kind}, ${p.location || 'Istanbul'}: TUNK ${String(k + 1).padStart(2, '0')}`} decoding="async" {...imgAttrs(g)} sizes={featureSrcs.has(g) || wideSrcs.has(g) ? '100vw' : HALF_SIZES} />
+                      <LazyImg src={g} alt={`${p.altName || p.name}, ${p.kind}, ${p.location || 'Istanbul'}: TUNK ${String(k + 1).padStart(2, '0')}`} decoding="async" {...imgAttrs(g)} sizes={featureSrcs.has(g) || wideSrcs.has(g) ? '100vw' : HALF_SIZES} />
                       <figcaption className="pl-cap">{String(k + 1).padStart(2, '0')}</figcaption>
                     </Reveal>
               );

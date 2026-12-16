@@ -212,12 +212,12 @@ def main():
         tr = f'<p lang="tr">{esc(p["paraTr"])}</p>' if p.get('paraTr') else ''
         # <noscript>: browsers running the app never fetch these twice
         imgs = '<noscript>' + ''.join(
-            f'<img src="/{esc(g.lstrip("./"))}" alt="{esc(p["name"])}, {esc(p.get("kind"))}, {esc(loc)}: TUNK" />'
+            f'<img src="/{esc(g.lstrip("./"))}" alt="{esc(p.get("altName") or p["name"])}, {esc(p.get("kind"))}, {esc(loc)}: TUNK" />'
             for g in [p.get('hero')] + [x.get('src') if isinstance(x, dict) else x
                                         for x in p.get('gallery') or []] if g) + '</noscript>'
         nxt = projects[(i + 1) % len(projects)]
         body = (f'{nav}<article><h1>{esc(p["name"])}</h1><p>{esc(s["desc"])}</p>'
-                f'{paragraphs(p.get("para"))}{tr}{read_more(p)}{dl}{note}{imgs}</article>'
+                f'{paragraphs(p.get("summary")) if p.get("seoDesc") else ""}{paragraphs(p.get("para"))}{tr}{read_more(p)}{dl}{note}{imgs}</article>'
                 f'<p><a href="/work">All projects</a> · Next: <a href="/work/{esc(nxt["slug"])}">{esc(nxt["name"])}</a></p>')
         hero = p.get('hero') if not (p.get('heroVideo') or p.get('heroVideoLocal')) else None
         write(f'work/{p["slug"]}.html',
