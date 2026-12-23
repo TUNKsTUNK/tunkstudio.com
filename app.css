@@ -599,3 +599,6 @@ h1,h2,h3,h4,h5,h6,button,input,textarea,select { font-family: var(--font-sans); 
 @media (max-width: 640px) {
   .pj-grid-g.grid-wide .g-cell { margin-bottom: 14px; }
 }
+
+/* photographs: no drag, no long-press save sheet (see the listeners in index.html) */
+img, video { -webkit-touch-callout: none; -webkit-user-drag: none; -webkit-user-select: none; user-select: none; }

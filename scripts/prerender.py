@@ -77,6 +77,17 @@ def paragraphs(text):
     return ''.join(f'<p>{esc(p)}</p>' for p in str(text or '').split('\n\n') if p.strip())
 
 
+def light(src):
+    """The WebP the app shows for a hero (Frame in index.html), or the photo itself."""
+    try:
+        js = open(os.path.join(ROOT, 'assets/img-variants.js'), encoding='utf-8').read()
+        listed, _ = json.JSONDecoder().raw_decode(re.sub(r',\s*\}', '}', js[js.index('{'):]))
+        webp = (listed.get(src) or [])[3:]
+    except (OSError, ValueError):
+        return src
+    return webp[0][-1][0] if webp else src
+
+
 def render_head(tpl, title, desc, url, image, og_type, ld, preload=None):
     tpl = re.sub(r'\n[^\n]*data-home-only[^\n]*', '', tpl)  # home-page-only hints (hero preload)
     tpl = re.sub(r'\n\s*<meta (?:property="og:|name="twitter:)[^>]*>', '', tpl)  # home's share tags; each page gets its own
@@ -223,7 +234,7 @@ def main():
         write(f'work/{p["slug"]}.html',
               render_page(tpl, body, title=s['title'], desc=s['desc'], url=s['url'],
                           image=s.get('image') or DEFAULT_IMAGE, og_type='article', ld=s.get('ld'),
-                          preload='/' + hero.lstrip('./') if hero else None))
+                          preload='/' + light(hero).lstrip('./') if hero else None))
 
     # --- old URLs: Pages can't send a 301, so a canonical + instant redirect
     slugs = {p['slug'] for p in projects}

@@ -92,7 +92,9 @@ function pageSEO(page) {
             '@type': 'ImageObject',
             contentUrl: base + '/' + g.replace(/^\.?\//, ''),
             caption: `${p.altName || p.name} by TUNK, ${p.kind || p.category || ''}, ${loc}`,
-            creditText: p.photographer || undefined,
+            creditText: p.photographer || SITE_NAME,
+            copyrightNotice: `© ${SITE_NAME}${p.photographer && p.photographer !== SITE_NAME ? ' / Photography: ' + p.photographer : ''}. All rights reserved.`,
+            acquireLicensePage: base + '/contact',
             creator: { '@type': 'Organization', '@id': base + '/#studio', name: SITE_NAME },
           })) : undefined;
         })(),

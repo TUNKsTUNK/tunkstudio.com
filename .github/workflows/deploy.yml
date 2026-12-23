@@ -32,6 +32,17 @@ jobs:
         with:
           node-version: 22
       - run: npm install --no-save --no-package-lock @babel/standalone@7.29.0
+      # photographs: PROJECT_TUNK_00 names, web sizes, rights notice inside each file
+      - uses: actions/cache@v4
+        with:
+          path: .webp-cache
+          key: webp-${{ hashFiles('data.js') }}-${{ github.sha }}
+          restore-keys: |
+            webp-
+      - run: |
+          python3 -m venv /tmp/webp
+          /tmp/webp/bin/pip install -q pillow
+          /tmp/webp/bin/python scripts/publish_images.py .
       - run: node scripts/build.mjs _site
       - run: TUNK_ROOT=_site python3 scripts/prerender.py
 

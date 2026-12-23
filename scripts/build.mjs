@@ -19,7 +19,7 @@ const Babel = require('@babel/standalone');
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const OUT = path.resolve(process.argv[2] || '_site');
-const SKIP = new Set(['.git', '.github', 'node_modules', 'scripts', path.basename(OUT)]);
+const SKIP = new Set(['.git', '.webp-cache', '.github', 'node_modules', 'scripts', path.basename(OUT)]);
 
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });

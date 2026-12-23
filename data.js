@@ -8,7 +8,9 @@ window.DATA = {
   site: {
     discipline: "ARCHITECTURE · IMMERSIVE INSTALLATIONS · EXHIBITION DESIGN",
     language: "EN · TR",
-    copyright: "© TUNK · ISTANBUL · EST. 2014",
+    copyright: "© TUNK · ISTANBUL · EST. 2014 · ALL RIGHTS RESERVED · TÜM HAKLARI SAKLIDIR",
+    rights: "Images and designs may not be used without written permission.",
+    rightsTr: "Görseller ve tasarımlar yazılı izin olmadan kullanılamaz.",
   },
 
   // Work page order: strongest photography first (edit freely; unlisted projects follow by year)
