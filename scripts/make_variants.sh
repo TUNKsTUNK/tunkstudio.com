@@ -23,14 +23,22 @@ out=assets/img-variants.js
   find assets/projects -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' \) ! -name "*.w${W}.jpg" | sort |
   while IFS= read -r src; do
     read -r w h < <(sips -g pixelWidth -g pixelHeight "$src" | awk '/pixelWidth/{w=$2} /pixelHeight/{h=$2} END{print w, h}')
+    # optional WebP copies next to the photo (foo.w1200.webp, foo.w1800.webp ...)
+    webp=""
+    for f in "${src%.*}".w*.webp; do
+      [ -f "$f" ] || continue
+      n="${f%.webp}"; n="${n##*.w}"
+      webp="$webp${webp:+, }[\"$f\", $n]"
+    done
+    [ -n "$webp" ] && webp=", [$webp]"
     if [ "$w" -gt 1500 ]; then
       dst="${src%.*}.w${W}.jpg"
       if [ ! -f "$dst" ] || [ "$src" -nt "$dst" ]; then
         sips -s format jpeg -s formatOptions 70 --resampleWidth "$W" "$src" --out "$dst" >/dev/null
       fi
-      printf '  "%s": [%s, %s, "%s"],\n' "$src" "$w" "$h" "$dst"
+      printf '  "%s": [%s, %s, "%s"%s],\n' "$src" "$w" "$h" "$dst" "$webp"
     else
-      printf '  "%s": [%s, %s, null],\n' "$src" "$w" "$h"
+      printf '  "%s": [%s, %s, null%s],\n' "$src" "$w" "$h" "$webp"
     fi
   done
   echo "};"
