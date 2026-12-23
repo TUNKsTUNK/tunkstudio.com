@@ -913,6 +913,30 @@ function Nav({ page, go, dark = false }) {
     document.addEventListener(t, (e) => { if (onPhoto(e)) e.preventDefault(); }));
 })();
 
+/* A tab left open across an update still asks for photographs under their old
+   addresses. When one is missing, look at the live page: if the site has changed
+   since this tab was opened, load the current version (once a minute at most). */
+(() => {
+  const dataVersion = (root) => {
+    const s = root.querySelector('script[src*="data.js"]');
+    return s && s.getAttribute('src');
+  };
+  let checking = false;
+  window.addEventListener('error', (e) => {
+    const el = e.target;
+    if (checking || !el || el.tagName !== 'IMG' || !/assets\/projects\//.test(el.currentSrc || el.src)) return;
+    checking = true;
+    fetch(window.location.href, { cache: 'reload' }).then((r) => r.text()).then((t) => {
+      const live = dataVersion(new DOMParser().parseFromString(t, 'text/html'));
+      const last = Number(sessionStorage.getItem('tunk-reloaded') || 0);
+      if (live && live !== dataVersion(document) && Date.now() - last > 60000) {
+        sessionStorage.setItem('tunk-reloaded', String(Date.now()));
+        window.location.reload();
+      }
+    }).catch(() => {}).finally(() => { checking = false; });
+  }, true);
+})();
+
 /* ---------- footer ---------- */
 /* href + client-side navigation: crawlers follow the real URL, people get the SPA transition */
 function pageHref(p) {
