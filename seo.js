@@ -87,6 +87,7 @@ function pageSEO(page) {
         // every project photo, captioned with the studio name so image search ties the work to TUNK
         image: (() => {
           const srcs = [p.hero, ...(p.gallery || []).map((g) => (typeof g === 'string' ? g : g.src))]
+            .map((g) => g && g.split('?')[0]) // the build adds ?v=<hash>
             .filter((g, k, a) => g && /\.(jpe?g|png|webp)$/i.test(g) && a.indexOf(g) === k);
           return srcs.length ? srcs.map((g) => ({
             '@type': 'ImageObject',

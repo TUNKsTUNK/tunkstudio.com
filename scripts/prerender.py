@@ -262,10 +262,11 @@ def main():
                                                   for x in p.get('gallery') or []]
         seen = []
         for g in srcs:
-            if g and re.search(r'\.(jpe?g|png|webp)$', g, re.I) and g not in seen:
+            g = (g or '').split('?')[0]   # the build adds ?v=<hash>; list the plain address
+            if re.search(r'\.(jpe?g|png|webp)$', g, re.I) and g not in seen:
                 seen.append(g)
         return seen
-    covers = [p.get('thumb') or p.get('hero') for p in projects if p.get('gallery')]
+    covers = [(p.get('thumb') or p.get('hero') or '').split('?')[0] for p in projects if p.get('gallery')]
     urls = [(SITE + '/', [c for c in covers if c])] + [(f'{SITE}/{s}', []) for s in sections if s != 'kvkk'] + \
            [(f'{SITE}/work/{p["slug"]}', photos(p)) for p in projects]
     write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n'
